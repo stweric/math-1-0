@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>國一數學 1-1 二元一次方程式 考卷</title>
+<meta name="claude:search" content="國中七年級數學 1-1 二元一次方程式的 10 題選擇題線上考卷。一次顯示一題，可上一題、下一題，交卷後顯示總分、各單元答對率，並只對答錯的題目提供詳解。介面為手機直式、大字體、清爽配色的測驗頁。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f9f8;--card:#fff;--ink:#1f2d2b;--mute:#5d6f6c;--pri:#0f9d8a;--priS:#d9f2ee;--ok:#1b8a4b;--okS:#e0f5e8;--bad:#c93b3b;--badS:#fdeaea;--line:#d5e3e0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a19;--card:#18262a;--ink:#e7f1ef;--mute:#9db2ae;--pri:#3cc4b0;--priS:#183b38;--ok:#5fd08b;--okS:#14301f;--bad:#ff8a8a;--badS:#3a1d1d;--line:#2b3f40}}
+:root[data-theme="dark"]{--bg:#101a19;--card:#18262a;--ink:#e7f1ef;--mute:#9db2ae;--pri:#3cc4b0;--priS:#183b38;--ok:#5fd08b;--okS:#14301f;--bad:#ff8a8a;--badS:#3a1d1d;--line:#2b3f40}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.65 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:4px 0 12px}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pri);transition:width .25s}
+.meta{display:flex;justify-content:space-between;color:var(--mute);font-size:17px;margin:8px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
+.tag{display:inline-block;background:var(--priS);color:var(--pri);border-radius:20px;padding:2px 12px;font-size:16px;margin:0 6px 8px 0;font-weight:600}
+.q{font-size:22px;font-weight:600;margin:4px 0 14px}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;cursor:pointer}
+.opt b{color:var(--pri);margin-right:8px}
+.opt.sel{border-color:var(--pri);background:var(--priS)}
+.nav{display:flex;gap:10px;margin-top:14px}
+.btn{flex:1;font:inherit;font-weight:700;border:0;border-radius:14px;padding:14px;cursor:pointer;background:var(--pri);color:#fff}
+.btn.g{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.btn:disabled{opacity:.4}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--mute);font:600 15px/30px inherit;text-align:center;cursor:pointer;padding:0}
+.dot.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.dot.cur{outline:3px solid var(--priS);border-color:var(--pri)}
+.warn{color:var(--bad);font-size:17px;margin-top:10px}
+.score{text-align:center}
+.score .n{font-size:56px;font-weight:800;color:var(--pri);line-height:1.2}
+.row{margin:12px 0}
+.row .t{display:flex;justify-content:space-between;font-size:18px}
+.ok{background:var(--okS);color:var(--ok);border-radius:12px;padding:10px 14px;margin:8px 0;font-weight:600}
+.bad{background:var(--card);border:2px solid var(--bad);border-radius:14px;padding:14px;margin:12px 0}
+.bad h3{margin:0 0 6px;font-size:20px;color:var(--bad)}
+.bad p{margin:6px 0;font-size:18px}
+.bad .k{font-weight:700;color:var(--pri)}
+.enc{background:var(--priS);border-radius:14px;padding:14px;font-size:18px}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+var U=["二元一次式","方程式的判斷與解","列式與敘述配對","整數解與位數問題"];
+var Q=[
+{u:0,lv:"基礎",q:"當 x = 3、y = −2 時，二元一次式 4x − 5y + 1 的值為多少？",o:["23","22","3","−22"],a:0,
+ s:"代入並加括號：4×3 − 5×(−2) + 1 = 12 + 10 + 1 = 23。",
+ e:"−5 乘 −2 忘了變正，算成 12 − 10 + 1 = 3；或漏掉 +1 得 22；或把 x、y 代反得 −22。",
+ x:"x = 2、y = −1 時，3x − 4y + 2 = 6 + 4 + 2 = 12。"},
+{u:0,lv:"基礎",q:"化簡 (3x + 2y) − (x − 4y) 的結果為何？",o:["2x − 2y","2x + 6y","4x + 6y","4x − 2y"],a:1,
+ s:"去括號，負號後每一項都變號：3x + 2y − x + 4y = (3x − x) + (2y + 4y) = 2x + 6y。",
+ e:"負號只分配給 x，沒有分配給 −4y，所以 y 項算成 2y − 4y。",
+ x:"(5a + b) − (2a − 3b) = 5a + b − 2a + 3b = 3a + 4b。"},
+{u:1,lv:"基礎",q:"下列哪一個是二元一次方程式？",o:["2x + 3y − 5","x² + y = 7","3x + 2y = x + 2y + 4","2(x − 1) = y + 3"],a:3,
+ s:"D 整理：2x − 2 = y + 3，得 2x − y = 5，有等號、兩個未知數、最高次 1。A 沒有等號；B 有 x²；C 兩邊的 2y 消掉，只剩 2x = 4，是一元。",
+ e:"沒先整理就數未知數，誤選 C；或沒注意到要有等號，誤選 A。",
+ x:"3(x + 1) = y − 2 整理成 3x − y = −5，是二元一次方程式。"},
+{u:1,lv:"基礎",q:"下列哪一組 (x, y) 是方程式 3x − 2y = 4 的解？",o:["x = 1，y = 2","x = 2，y = 1","x = 0，y = 2","x = 2，y = −1"],a:1,
+ s:"逐一代入左式：A 3 − 4 = −1；B 6 − 2 = 4 ✓；C 0 − 4 = −4；D 6 + 2 = 8。只有 B 等於 4。",
+ e:"把 x、y 的位置放反，選成 x = 1、y = 2。",
+ x:"x + 2y = 5 的解是 (1, 2)，不是 (2, 1)，因為 2 + 2 = 4 ≠ 5。"},
+{u:2,lv:"基礎",q:"小宇有 x 元，小欣有 y 元，且 x = 2y − 15。下列敘述何者正確？",o:["小宇的錢比小欣的 2 倍少 15 元","小宇的錢比小欣的 2 倍多 15 元","小欣的錢比小宇的 2 倍少 15 元","小宇的錢的 2 倍比小欣少 15 元"],a:0,
+ s:"等號左邊 x 是被描述的人（小宇），右邊 2y − 15 是「小欣的錢乘 2 再減 15」，所以是小欣的 2 倍少 15 元。",
+ e:"把「少 15」看成「多 15」，或搞混誰是主詞、誰是倍數。",
+ x:"a = 3b + 4，表示 a 比 b 的 3 倍多 4。"},
+{u:2,lv:"應用",q:"一個二位數，十位數字為 y，個位數字為 x。若將兩個數字對調，所得新數比原數大 27，則化簡後可列出下列哪一個方程式？",o:["x − y = 3","x − y = 27","y − x = 3","x + y = 3"],a:0,
+ s:"原數 10y + x，新數 10x + y。新數 − 原數 = 27：(10x + y) − (10y + x) = 9x − 9y = 27，兩邊除以 9 得 x − y = 3。",
+ e:"忘了兩邊除以 9 就選 x − y = 27；或把大小減反，寫成 y − x = 3。",
+ x:"對調後新數比原數大 18，則 9x − 9y = 18，化簡得 x − y = 2。"},
+{u:0,lv:"應用",q:"若 3x − 4y = 5，則 9x − 12y + 2 的值為多少？",o:["7","13","15","17"],a:3,
+ s:"9x − 12y = 3(3x − 4y) = 3×5 = 15，再加 2 得 17。",
+ e:"沒有乘 3，直接 5 + 2 = 7；或只算 15 就停下來，忘了 +2。",
+ x:"若 2x − y = 4，則 6x − 3y + 1 = 3×4 + 1 = 13。"},
+{u:3,lv:"應用",q:"文具店的筆每枝 3 元，橡皮擦每個 2 元。小凱剛好花了 20 元，且筆和橡皮擦都至少買 1 個，共有幾種買法？",o:["2 種","3 種","4 種","6 種"],a:1,
+ s:"設筆 x 枝、橡皮擦 y 個，3x + 2y = 20。x 要是偶數：x = 2 → y = 7；x = 4 → y = 4；x = 6 → y = 1。x = 1、3、5 時 y 不是整數。共 3 種。",
+ e:"把 x = 0、y = 10 也算進去（筆一枝都沒買，不合題意），變成 4 種。",
+ x:"2x + 3y = 12 的正整數解只有 (3, 2) 一組。"},
+{u:3,lv:"挑戰",q:"有一個二位數，其數值恰好是它的數字和的 7 倍，這樣的二位數共有幾個？",o:["2 個","3 個","4 個","5 個"],a:2,
+ s:"設十位 a、個位 b：10a + b = 7(a + b)，3a = 6b，a = 2b。b = 1、2、3、4 時 a = 2、4、6、8，得 21、42、63、84，共 4 個（b = 5 時 a = 10 不是一位數）。",
+ e:"枚舉不完整，漏掉 84；或列式時 10a + b 寫成 a + b。",
+ x:"二位數是數字和的 4 倍：10a + b = 4a + 4b，b = 2a，得 12、24、36、48。"},
+{u:2,lv:"挑戰",q:"將 8% 的食鹽水 x 公克與 20% 的食鹽水 y 公克混合，可得到 12% 的食鹽水。依題意，化簡後可列出下列哪一個方程式？",o:["x − 2y = 0","2x − y = 0","0.08x + 0.20y = 0.12","x + 2y = 0"],a:0,
+ s:"混合前後鹽的重量相等，混合後總重是 (x + y) 公克：0.08x + 0.20y = 0.12(x + y)，整理得 0.08y = 0.04x，即 x − 2y = 0。",
+ e:"右邊只寫 0.12，忘了乘總重 (x + y)；或整理時把 x、y 的係數搞反。",
+ x:"4% 與 10% 的鹽水混成 6%：0.04x + 0.10y = 0.06(x + y)，得 x = 2y 的類似結果 x − 2y = 0。"}
+];
+var L="ABCD",cur=0,ans=[],warned=false,done=false,app=document.getElementById("app");
+function dots(){var h='<div class="dots">';for(var i=0;i<Q.length;i++)h+='<button class="dot'+(ans[i]!==undefined?' on':'')+(i===cur?' cur':'')+'" onclick="go('+i+')">'+(i+1)+'</button>';return h+'</div>'}
+function go(i){cur=i;warned=false;draw()}
+function pick(i){ans[cur]=i;warned=false;draw()}
+function next(){if(cur<Q.length-1){go(cur+1)}else{submit()}}
+function submit(){var n=0;for(var i=0;i<Q.length;i++)if(ans[i]===undefined)n++;if(n>0&&!warned){warned=true;draw();return}done=true;window.scrollTo(0,0);draw()}
+function draw(){done?result():quiz()}
+function quiz(){var q=Q[cur],un=0,i;for(i=0;i<Q.length;i++)if(ans[i]===undefined)un++;
+var h='<h1>國一數學 1-1 二元一次方程式</h1><div class="bar"><i style="width:'+((cur+1)/Q.length*100)+'%"></i></div><div class="meta"><span>第 '+(cur+1)+' / '+Q.length+' 題</span><span>已答 '+(Q.length-un)+' 題</span></div><div class="card"><span class="tag">'+U[q.u]+'</span><span class="tag">'+q.lv+'</span><div class="q">'+q.q+'</div>';
+for(i=0;i<4;i++)h+='<button class="opt'+(ans[cur]===i?' sel':'')+'" onclick="pick('+i+')"><b>'+L[i]+'</b>'+q.o[i]+'</button>';
+h+='</div><div class="nav"><button class="btn g" onclick="go('+(cur-1)+')"'+(cur===0?' disabled':'')+'>上一題</button><button class="btn" onclick="next()">'+(cur===Q.length-1?'交卷':'下一題')+'</button></div>';
+if(warned)h+='<div class="warn">還有 '+un+' 題沒作答。可以點下面的圓點回去補答，或再按一次「'+(cur===Q.length-1?'交卷':'下一題')+'」直接交卷。</div>';
+if(warned&&cur!==Q.length-1)h+='<div class="nav"><button class="btn g" onclick="submit()">直接交卷</button></div>';
+app.innerHTML=h+dots()}
+function result(){var c=0,i,t=[0,0,0,0],r=[0,0,0,0];
+for(i=0;i<Q.length;i++){t[Q[i].u]++;if(ans[i]===Q[i].a){c++;r[Q[i].u]++}}
+var p=Math.round(c/Q.length*100);
+var h='<h1>成績單</h1><div class="card score"><div>總分</div><div class="n">'+c+' / '+Q.length+'</div><div>答對率 '+p+'%</div></div><div class="card"><b>各單元答對率</b>';
+for(i=0;i<4;i++)if(t[i]){var q=Math.round(r[i]/t[i]*100);h+='<div class="row"><div class="t"><span>'+U[i]+'</span><span>'+r[i]+'/'+t[i]+'（'+q+'%）</span></div><div class="bar"><i style="width:'+q+'%"></i></div></div>'}
+h+='</div><h1>逐題檢討</h1>';
+var weak={};
+for(i=0;i<Q.length;i++){var k=Q[i];
+if(ans[i]===k.a){h+='<div class="ok">第 '+(i+1)+' 題　答對了 ✓</div>'}
+else{weak[U[k.u]]=1;h+='<div class="bad"><h3>第 '+(i+1)+' 題　答錯了　<small>'+U[k.u]+'</small></h3><p>'+k.q+'</p><p><span class="k">你的答案：</span>'+(ans[i]===undefined?'未作答':L[ans[i]]+'　'+k.o[ans[i]])+'</p><p><span class="k">正確答案：</span>'+L[k.a]+'　'+k.o[k.a]+'</p><p><span class="k">解題過程：</span>'+k.s+'</p><p><span class="k">可能錯在哪：</span>'+k.e+'</p><p><span class="k">類似小例子：</span>'+k.x+'</p></div>'}}
+var w=Object.keys(weak);
+h+='<div class="enc">'+(w.length?'你已經做出 '+c+' 題了，很棒！錯題多半是小地方，訂正一次就會記住。建議加強：'+w.join('、')+'。':'全部答對，太厲害了！可以再挑戰更難的題目喔。')+'</div>';
+h+='<div class="nav"><button class="btn" onclick="again()">重新作答</button></div>';
+app.innerHTML=h}
+function again(){cur=0;ans=[];warned=false;done=false;window.scrollTo(0,0);draw()}
+draw();
+</script>
+</body>
+</html>
